@@ -1,0 +1,19 @@
+{
+  "title": "740 Certified Quantum Error-Correcting Code Improvements Over codetables.de Across GF(2), GF(3), GF(4), and GF(5)",
+  "upload_type": "dataset",
+  "description": "740 certified stabilizer quantum error-correcting code improvements over live codetables.de (29 Dec 2026) across q = 2, 3, 4, 5 and distances d = 5..19 (673 unbeaten across 2024-2026 preprints; 291/313 mutually non-dominated masters), including three +2 distance jumps at q=4 ([[99,37,19]]_4, [[99,36,19]]_4, [[100,37,19]]_4) and 41 ternary d=13 paired-site codes on GF(81), with full witnesses and independent verifiers.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "quantum error correction",
+    "stabilizer codes",
+    "codetables",
+    "nonbinary quantum codes",
+    "Hermitian dual-containing codes"
+  ]
+}
